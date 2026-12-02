@@ -1,12 +1,26 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/enums` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.2 - 2026-12-02
+
+### Added
+
+- The PHPStan rule `philEnums.foreignTransition`, loaded with the declaration rule: a `#[TransitionsTo]` that names a
+  case of another enum, directly, through a constant or through an imported alias of the other enum, is reported at
+  analysis time on the line of its argument, instead of the `LogicException` of the first call to `AsStatefulEnumTrait`.
+
+### Changed
+
+- The development requirements add `phpstan/phpstan` 2.3, for the `RuleTestCase` of the rules.
+
 ## 0.3.1 - 2026-11-17
 
-The next version is 0.3.1: documentation only.
+Documentation only.
 
 ### Changed
 
