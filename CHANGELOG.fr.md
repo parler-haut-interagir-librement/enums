@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=50156c4612ca563274ec10acfdc4faa39c963f94700fa0a0c4d8310ca86ddca3 -->
+<!-- phil-dev source-sha256=45ebd7ea71719c4e5bf5d1aff40f4be0a491626cc38b95fc4aa424fc5e08e66e -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `phil/enums` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.1 - 2026-12-26
+
+### Modifié
+
+- `parse()`, `tryParse()` et `Reflection::parse()` prennent du tiers aux deux tiers du temps d'avant : environ 3,5 µs au
+  lieu de 9,3 µs pour la dernière valeur d'une enum de soixante cas. Elles lisent les mêmes entrées, dans le même
+  ordre.
+- Des bancs d'essai des ensembles, de `parse()`, d'un cas trouvé par ses métadonnées et d'un tirage au sort.
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
 
 ## 0.4.0 - 2026-12-18
 
